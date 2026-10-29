@@ -1,0 +1,1 @@
+[clawd-debug](https://github.com/itsomidho/clawd-debug) · [releases](https://github.com/itsomidho/clawd-debug/releases) · part of the [clawd family](https://github.com/itsomidho/clawd-debug/wiki/Installation#the-clawd-family) · MIT
